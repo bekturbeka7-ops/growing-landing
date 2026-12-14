@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Страница «Обо мне» — Growing Landing">
+    <title>Обо мне — Growing Landing</title>
+    <link rel="stylesheet" href="css/about.css">
+    <script src="js/about.js" defer></script>
+</head>
+<body>
+<header class="header" id="top">
+    <div class="container header-inner">
+        <a class="brand" href="index.html"><span class="brand-mark">G</span> grow<span class="brand-dot">.</span>dev</a>
+        <nav class="nav" aria-label="Основная навигация">
+            <a href="index.html">Главная</a>
+            <a href="index.html#projects">Проекты</a>
+            <a href="index.html#contact">Контакты</a>
+        </nav>
+        <a class="header-cta" href="index.html">← На главную</a>
+    </div>
+</header>
+
+<main>
+    <!-- Задание 1: профиль (имя, профессия, город, описание) -->
+    <section class="section container about" id="profile">
+        <div class="section-heading">
+            <div>
+                <p class="section-label">Профиль</p>
+                <h2>Обо <em>мне.</em></h2>
+            </div>
+            <p class="section-intro">Эти данные выводятся из JavaScript, а не написаны в HTML.</p>
+        </div>
+
+        <div class="about-grid">
+            <div class="about-panel">
+                <h3 id="profile-name"></h3>
+                <p>Профессия: <strong id="profile-profession"></strong></p>
+                <p>Город: <strong id="profile-city"></strong></p>
+                <p>Возраст: <strong id="profile-age"></strong></p>
+                <p>Студент: <strong id="profile-student"></strong></p>
+                <p id="profile-description"></p>
+            </div>
+
+
+            <aside class="learning-panel">
+                <p class="learning-caption">ОПИСАНИЕ ПРОФИЛЯ</p>
+                <p id="profile-sentence-concat"></p>
+                <p id="profile-sentence-template"></p>
+                <p>Обо мне: <strong id="profile-project"></strong></p>
+                <p>Длина имени: 7</p>
+            </aside>
+        </div>
+    </section>
+
+    <!-- Задание 2: статистика -->
+    <section class="section section-soft" id="my-stats">
+        <div class="container">
+            <div class="section-heading">
+                <div>
+                    <p class="section-label">Статистика</p>
+                    <h2>Моя <em>статистика.</em></h2>
+                </div>
+                <p class="section-intro">Все числа рассчитываются в JavaScript.</p>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card"><strong id="stat-done">—</strong><span>Завершено проектов</span></div>
+                <div class="stat-card"><strong id="stat-total">—</strong><span>Всего проектов</span></div>
+                <div class="stat-card"><strong id="stat-months">—</strong><span>Месяцев обучения</span></div>
+                <div class="stat-card"><strong id="stat-average">—</strong><span>Проектов в месяц</span></div>
+                <div class="stat-card"><strong id="stat-remainder">—</strong><span>Остаток от деления</span></div>
+                <div class="stat-card"><strong id="stat-converted">—</strong><span>Number("5") + 2</span></div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<section class="section container" id="developer-level">
+    <div class="section-heading">
+        <div>
+            <p class="section-label">Уровень</p>
+            <h2>Мой уровень <em>разработчика.</em></h2>
+        </div>
+    </div>
+    <div class="about-panel">
+        <p>Количество проектов: <strong id="level-projects"></strong></p>
+        <p>Уровень: <strong id="level-result"></strong></p>
+        <p>Возраст: <strong id="level-age-status"></strong></p>
+        <p>Статус: <strong id="level-junior"></strong></p>
+    </div>
+</section>
+
+<section class="section section-soft" id="access-price">
+    <div class="container">
+        <div class="section-heading">
+            <div>
+                <p class="section-label">Доступ</p>
+                <h2>Доступ и <em>стоимость услуг.</em></h2>
+            </div>
+        </div>
+        <div class="about-panel">
+            <p>Доступ: <strong id="access-status"></strong></p>
+            <p>Исходная цена: <strong id="price-base"></strong></p>
+            <p>Скидка: <strong id="price-percent"></strong></p>
+            <p>Сумма скидки: <strong id="price-discount"></strong></p>
+            <p>Итоговая стоимость: <strong id="price-final"></strong></p>
+        </div>
+    </div>
+</section>
+
+<section class="section container" id="project-category">
+    <div class="section-heading">
+        <div>
+            <p class="section-label">Категория</p>
+            <h2>Выбор категории <em>проекта.</em></h2>
+        </div>
+    </div>
+    <div class="about-panel">
+        <label for="projectType">Тип проекта:</label>
+        <select id="projectType">
+            <option value="web">Веб-сайт</option>
+            <option value="mobile">Мобильное приложение</option>
+            <option value="game">Игра</option>
+            <option value="design">Дизайн</option>
+            <option value="other" selected>Другое</option>
+        </select>
+        <p>Категория: <strong id="category-name"></strong></p>
+        <p>Описание: <span id="category-description"></span></p>
+        <p>Пример: <strong id="category-example"></strong></p>
+    </div>
+</section>
+
+<section class="section section-soft" id="developer-card">
+    <div class="container">
+        <div class="section-heading">
+            <div>
+                <p class="section-label">Итог</p>
+                <h2>Мая <em>Карточка.</em></h2>
+            </div>
+        </div>
+
+        <div class="dev-card">
+            <div class="dev-block dev-profile">
+                <h3>Профиль</h3>
+                <p>Имя: <strong id="card-name"></strong></p>
+                <p>Возраст: <strong id="card-age"></strong></p>
+                <p>Статус: <strong id="card-age-status"></strong></p>
+            </div>
+
+            <div class="dev-block dev-level">
+                <h3>Уровень</h3>
+                <p>Проектов: <strong id="card-projects"></strong></p>
+                <p>Уровень: <strong id="card-level"></strong></p>
+                <p>Опыт (месяцев): <strong id="card-experience"></strong></p>
+                <p>Junior: <strong id="card-junior"></strong></p>
+            </div>
+
+            <div class="dev-block dev-category">
+                <h3>Категория проекта</h3>
+                <p>Категория: <strong id="card-category"></strong></p>
+                <p>Описание: <span id="card-description"></span></p>
+                <p>Пример: <strong id="card-example"></strong></p>
+                <p>Разработчик: <strong id="card-project-status"></strong></p>
+            </div>
+
+            <div class="dev-block dev-price">
+                <h3>Доступ и цена</h3>
+                <p>Доступ: <strong id="card-access"></strong></p>
+                <p>Исходная цена: <strong id="card-base-price"></strong></p>
+                <p>Скидка: <strong id="card-discount"></strong></p>
+                <p>Итого: <strong id="card-final-price"></strong></p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container footer-inner">
+        <a class="brand" href="index.html"><span class="brand-mark">G</span> grow<span class="brand-dot">.</span>dev</a>
+        <span>Учебный проект · Growing Landing</span>
+        <a href="index.html">На главную ↑</a>
+    </div>
+</footer>
+</body>
+</html>
